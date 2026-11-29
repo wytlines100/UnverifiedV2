@@ -89,3 +89,5 @@ wyt is inactive. And TheM1ddleM1n (known as C0smic) cannot access Discord at all
 Because Trust has updated client.js/UV2-Testing on the main repo and obfuscated the code, I have made a separate folder with my updates on and for those who want less features.
 
 Distributed under a proprietary All Rights Reserved license — see [LICENSE.md](LICENSE.md) for details — [Discord](https://dsc.gg/unverifiedv2)
+
+`Object.values(document.querySelector("#react"))[0].updateQueue.baseState.element.props.game` You can use this for client side stuff such as making new buttons, chat, etc
