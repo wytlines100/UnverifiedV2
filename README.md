@@ -22,7 +22,6 @@ Custom skyboxes, client-side weather and time, a full HUD system with a drag-and
 - [Commands](#commands)
 - [Configuration](#configuration)
 - [Menu pages](#menu-pages)
-- [Music Player](#music-player)
 - [Troubleshooting](#troubleshooting)
 - [Notes](#notes)
 - [Contributors](#contributors)
@@ -354,14 +353,6 @@ The **Config** page has three ways to save your setup:
 | **Settings** | Sounds, saving modules, menu key, menu layout, pause while open, VPN warning, Anti-AFK |
 | **Changelog** | Full version history fetched from GitHub |
 
-## Music Player
-
-UV2 Music Player is a separate script ([`UV2Music.js`](UV2Music.js)) that plays your YouTube playlist while you play. It's not part of the main client. Install it the same way as UV2 with Tampermonkey or Violentmonkey, using this link:
-
-```
-https://raw.githubusercontent.com/wytlines100/UnverifiedV2/refs/heads/main/UV2Music.js
-```
-
 ## Troubleshooting
 
 <details>
@@ -420,6 +411,6 @@ Modules depend on how Miniblox is built, so a game update can break one. Turn th
 wyt, jet, joudaALT, Trust, TheM1ddleM1n
 
 > [!NOTE]
-wyt is inactive. And TheM1ddleM1n (known as C0smic) cannot access Discord at all right now.
+wyt is inactive. And TheM1ddleM1n (known as C0smic) cannot access Discord at all.
 
 Distributed under a proprietary All Rights Reserved license — see [LICENSE.md](LICENSE.md) for details — [Discord](https://discord.gg/VwBcXPTuNw)
