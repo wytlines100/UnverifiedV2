@@ -57,10 +57,6 @@ A utility client for [Miniblox](https://miniblox.io), actively developed and mai
 
 Use the **Config** page to export all settings, module states, and keybinds as a JSON file, or import a previously saved config. Configs are versioned and portable across installs.
 
-## Music Player
-
-UV2 Music Player is a separate script (`UV2Music.js`) installable independently. It is not bundled with the main client.
-
 ## Menu Pages
 
 | Page | Contents |
@@ -84,7 +80,7 @@ UV2 Music Player is a separate script (`UV2Music.js`) installable independently.
 wyt, jet, joudaALT, Trust, TheM1ddleM1n
 
 > [!NOTE]
-wyt is inactive. And TheM1ddleM1n (known as C0smic) cannot access Discord at all right now.
+wyt is inactive. And TheM1ddleM1n (known as C0smic) cannot access Discord at all.
 
 Because Trust has updated client.js/UV2-Testing on the main repo and obfuscated the code, I have made a separate folder with my updates on and for those who want less features.
 
