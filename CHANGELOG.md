@@ -1,6 +1,8 @@
 # Changelog
 
 ## v5.2
+- Hardened how the client finds the game: if Miniblox ever changes its internals and the fast path breaks, the client now searches for the game by signature instead of going fully dark, so an update is less likely to take everything down at once
+- Removed the Best time board from Spleef (its server data was unreliable); Spleef now shows Wins only
 - Updated for the late-November 2026 Miniblox update: re-verified every feature against the new build and made the game-state hooks more resilient, so hearts/hunger and the scoreboard keep hiding in the pause menu and inventory and the match scoreboard keeps working even as Miniblox moves things around
 
 ## v5.1
